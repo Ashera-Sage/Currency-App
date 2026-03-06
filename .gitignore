@@ -1,0 +1,10 @@
+Currency_Model.h5
+FC_dataset_resnet50.h5
+venv/
+__pycache__/
+*.pyc
+dataset/
+*.zip
+*.mp4
+*.h5
+*.keras
